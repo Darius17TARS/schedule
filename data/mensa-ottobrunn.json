@@ -2,106 +2,14 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-11-27T13:56+00:00",
+ "fetched": "2026-11-30T15:35+00:00",
  "days": [
-  {
-   "date": "2026-11-27",
-   "dishes": [
-    {
-     "type": "Studitopf",
-     "name": "Kartoffelgulasch mit Paprika",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Überbackene Spinatknödel in Bergkäsesauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "15"
-     ]
-    },
-    {
-     "type": "",
-     "name": "Käsespätzle mit Röstzwiebeln",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlD",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "15"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Di Manzo - Rindfleisch in Balsamico",
-     "diet": "meat",
-     "allergens": [
-      "Sw"
-     ],
-     "additives": [
-      "1",
-      "5"
-     ]
-    },
-    {
-     "type": "Fisch",
-     "name": "Panierter Seelachs (1 Stück) mit Remouladensuce",
-     "diet": "meat",
-     "allergens": [
-      "Ei",
-      "Fi",
-      "Gl",
-      "GlW",
-      "Mi",
-      "Sf"
-     ],
-     "additives": [
-      "9"
-     ]
-    },
-    {
-     "type": "Süßspeise",
-     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Veganer Pudding Vanillegeschmack",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlH",
-      "So"
-     ],
-     "additives": []
-    }
-   ]
-  },
   {
    "date": "2026-11-30",
    "dishes": [
     {
      "type": "Pasta",
-     "name": "Ravioli mit Tomate-Basilikumfüllung , dazu Tomaten-Frischkäse Sauce",
+     "name": "Tortellini mit Käsefüllung , dazu Tomaten-Frischkäse Sauce",
      "diet": "vegetarian",
      "allergens": [
       "Ei",
@@ -109,11 +17,13 @@
       "GlW",
       "Mi"
      ],
-     "additives": []
+     "additives": [
+      "Kn"
+     ]
     },
     {
      "type": "Studitopf",
-     "name": "Polenta mit Wurzelgemüse",
+     "name": "Roter Linseneintopf mit Gemüse",
      "diet": "vegan",
      "allergens": [
       "Sl"
@@ -151,10 +61,25 @@
      ]
     },
     {
+     "type": "Süßspeise",
+     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": []
+    },
+    {
      "type": "Dessert (Glas)",
-     "name": "Bayerisch Creme mit Himbeermark",
+     "name": "Creme-Tiramisu",
      "diet": "meat",
      "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
       "Mi"
      ],
      "additives": [
@@ -168,13 +93,16 @@
    "dishes": [
     {
      "type": "Pasta",
-     "name": "Pasta mit mediterraner Tomatensauce",
-     "diet": "vegan",
+     "name": "Nudelauflauf mit Gemüse dazu Tomatensauce",
+     "diet": "vegetarian",
      "allergens": [
       "Gl",
-      "GlW"
+      "GlW",
+      "Mi"
      ],
-     "additives": []
+     "additives": [
+      "15"
+     ]
     },
     {
      "type": "Studitopf",
@@ -202,21 +130,23 @@
      "type": "Fleisch",
      "name": "Münchner Biergulasch vom Rind",
      "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlG",
-      "GlW"
-     ],
-     "additives": [
-      "99"
-     ]
+     "allergens": [],
+     "additives": []
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
+     "name": "Kirsch-Mascarpone-Creme",
+     "diet": "vegetarian",
+     "allergens": [
+      "Mi",
+      "Sc",
+      "ScM",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
     }
    ]
   },
@@ -541,8 +471,8 @@
       "So"
      ],
      "additives": [
-      "1",
-      "Kn"
+      "Kn",
+      "1"
      ]
     },
     {
@@ -612,6 +542,57 @@
      "additives": [
       "Kn"
      ]
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "dishes": [
+    {
+     "type": "Studitopf",
+     "name": "Linsensuppe mit Koriander und Minze",
+     "diet": "vegan",
+     "allergens": [
+      "Sf",
+      "Sl"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Fisch",
+     "name": "Gebratenes Seelachsfilet (1 Stück) mit Gemüse und Weißweinsauce",
+     "diet": "meat",
+     "allergens": [
+      "Fi",
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sl",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
+    },
+    {
+     "type": "Süßspeise",
+     "name": "Marillenknödel mit Vanillesauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": []
     },
     {
      "type": "Dessert (Glas)",
