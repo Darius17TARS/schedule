@@ -2,11 +2,24 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-11-30T15:35+00:00",
+ "fetched": "2026-12-01T22:45+00:00",
  "days": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "dishes": [
+    {
+     "type": "Pasta",
+     "name": "Nudelauflauf mit Gemüse dazu Tomatensauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": [
+      "15"
+     ]
+    },
     {
      "type": "Pasta",
      "name": "Tortellini mit Käsefüllung , dazu Tomaten-Frischkäse Sauce",
@@ -31,19 +44,23 @@
      "additives": []
     },
     {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Kartoffeltaschen mit Kräuterfrischkäse und Sauerrahmdip",
-     "diet": "vegetarian",
+     "type": "",
+     "name": "Couscous mit Gemüse",
+     "diet": "vegan",
      "allergens": [
       "Gl",
-      "GlG",
-      "Mi",
-      "Sf",
-      "Sl"
+      "GlW"
      ],
-     "additives": [
-      "1"
-     ]
+     "additives": []
+    },
+    {
+     "type": "Vegetarisch/fleischlos",
+     "name": "Frische Rahmschwammerl",
+     "diet": "vegetarian",
+     "allergens": [
+      "Mi"
+     ],
+     "additives": []
     },
     {
      "type": "Fleisch",
@@ -61,74 +78,8 @@
      ]
     },
     {
-     "type": "Süßspeise",
-     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Creme-Tiramisu",
-     "diet": "meat",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "14"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "dishes": [
-    {
-     "type": "Pasta",
-     "name": "Nudelauflauf mit Gemüse dazu Tomatensauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "15"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Gersteneintopf",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlG",
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Frische Rahmschwammerl",
-     "diet": "vegetarian",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
      "type": "Fleisch",
-     "name": "Münchner Biergulasch vom Rind",
+     "name": "Paprikagulasch vom Rind",
      "diet": "meat",
      "allergens": [],
      "additives": []
@@ -341,8 +292,8 @@
       "Sl"
      ],
      "additives": [
-      "11",
-      "Kn"
+      "Kn",
+      "11"
      ]
     },
     {
@@ -355,8 +306,8 @@
       "Sl"
      ],
      "additives": [
-      "11",
-      "Kn"
+      "Kn",
+      "11"
      ]
     },
     {
@@ -471,8 +422,8 @@
       "So"
      ],
      "additives": [
-      "Kn",
-      "1"
+      "1",
+      "Kn"
      ]
     },
     {
@@ -593,6 +544,50 @@
       "Mi"
      ],
      "additives": []
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "dishes": [
+    {
+     "type": "Studitopf",
+     "name": "Kartoffelgulasch mit Paprika",
+     "diet": "vegan",
+     "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück) und Bratensauce",
+     "diet": "meat",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Vegan",
+     "name": "Blumenkohl-Käse-Medaillon mit Salsa",
+     "diet": "vegetarian",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sl"
+     ],
+     "additives": [
+      "11"
+     ]
     },
     {
      "type": "Dessert (Glas)",
