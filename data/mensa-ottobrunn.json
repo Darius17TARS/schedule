@@ -2,27 +2,14 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-01T22:45+00:00",
+ "fetched": "2026-12-03T03:54+00:00",
  "days": [
   {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "dishes": [
     {
      "type": "Pasta",
-     "name": "Nudelauflauf mit Gemüse dazu Tomatensauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "15"
-     ]
-    },
-    {
-     "type": "Pasta",
-     "name": "Tortellini mit Käsefüllung , dazu Tomaten-Frischkäse Sauce",
+     "name": "Überbackene Tortellini mit Käsefüllung mit Champignons und Gemüse",
      "diet": "vegetarian",
      "allergens": [
       "Ei",
@@ -35,83 +22,12 @@
      ]
     },
     {
-     "type": "Studitopf",
-     "name": "Roter Linseneintopf mit Gemüse",
-     "diet": "vegan",
-     "allergens": [
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "",
-     "name": "Couscous mit Gemüse",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Frische Rahmschwammerl",
-     "diet": "vegetarian",
-     "allergens": [
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Cordon bleu vom Schwein (1 Stück) (mit Formfleisch Kochschinken)",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "2",
-      "3",
-      "8"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Paprikagulasch vom Rind",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Kirsch-Mascarpone-Creme",
-     "diet": "vegetarian",
-     "allergens": [
-      "Mi",
-      "Sc",
-      "ScM",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "dishes": [
-    {
      "type": "Pasta",
      "name": "Vegane Pasta mit Räuchertofu",
      "diet": "vegan",
      "allergens": [
       "Gl",
       "GlW",
-      "Sl",
       "So"
      ],
      "additives": []
@@ -125,7 +41,7 @@
     },
     {
      "type": "Vegetarisch/fleischlos",
-     "name": "Yufkateigschnecke mit Spinatfüllung mit Sojajoghurtdip",
+     "name": "Yufkateigschnecke mit Spinatfüllung mit Tomatensauce",
      "diet": "vegan",
      "allergens": [
       "Gl",
@@ -142,7 +58,7 @@
     },
     {
      "type": "Fleisch",
-     "name": "Hirschgulasch",
+     "name": "Hirschgulasch in Glühwein-Preiselbeersauce",
      "diet": "meat",
      "allergens": [
       "Sw"
@@ -153,9 +69,29 @@
      ]
     },
     {
-     "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
+     "type": "Fleisch",
+     "name": "Paprikagulasch vom Rind",
      "diet": "meat",
+     "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Bayrisch Creme mit frischen Himbeeren",
+     "diet": "meat",
+     "allergens": [
+      "Mi",
+      "Sc",
+      "ScM"
+     ],
+     "additives": [
+      "14"
+     ]
+    },
+    {
+     "type": "",
+     "name": "Frische Ananas mit Kokosflocken",
+     "diet": "vegan",
      "allergens": [],
      "additives": []
     }
@@ -292,8 +228,8 @@
       "Sl"
      ],
      "additives": [
-      "Kn",
-      "11"
+      "11",
+      "Kn"
      ]
     },
     {
@@ -422,8 +358,8 @@
       "So"
      ],
      "additives": [
-      "1",
-      "Kn"
+      "Kn",
+      "1"
      ]
     },
     {
@@ -588,6 +524,43 @@
      "additives": [
       "11"
      ]
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "dishes": [
+    {
+     "type": "Grill",
+     "name": "Gegrilltes Putensteak (1 Stück) mit Champignonsauce",
+     "diet": "meat",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
+    },
+    {
+     "type": "Studitopf",
+     "name": "Zartweizen mit Kürbis, Lauch und Kräutern",
+     "diet": "vegan",
+     "allergens": [
+      "Gl",
+      "GlW"
+     ],
+     "additives": []
     },
     {
      "type": "Dessert (Glas)",
