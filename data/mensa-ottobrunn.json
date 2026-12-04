@@ -2,169 +2,36 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-03T03:54+00:00",
+ "fetched": "2026-12-04T05:17+00:00",
  "days": [
-  {
-   "date": "2026-12-02",
-   "dishes": [
-    {
-     "type": "Pasta",
-     "name": "Überbackene Tortellini mit Käsefüllung mit Champignons und Gemüse",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Pasta",
-     "name": "Vegane Pasta mit Räuchertofu",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "So"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Studitopf",
-     "name": "Reistopf mit Kidneybohnen, Paprika und Mais",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Yufkateigschnecke mit Spinatfüllung mit Tomatensauce",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Sl",
-      "So",
-      "Sw"
-     ],
-     "additives": [
-      "2",
-      "3",
-      "4"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Hirschgulasch in Glühwein-Preiselbeersauce",
-     "diet": "meat",
-     "allergens": [
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Paprikagulasch vom Rind",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Bayrisch Creme mit frischen Himbeeren",
-     "diet": "meat",
-     "allergens": [
-      "Mi",
-      "Sc",
-      "ScM"
-     ],
-     "additives": [
-      "14"
-     ]
-    },
-    {
-     "type": "",
-     "name": "Frische Ananas mit Kokosflocken",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "dishes": [
-    {
-     "type": "Pasta",
-     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
-     "diet": "meat",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "15"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Rahmsauce",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegan",
-     "name": "Kürbisfalafel mit Zucchini-Hummus",
-     "diet": "vegan",
-     "allergens": [
-      "Se"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
-    }
-   ]
-  },
   {
    "date": "2026-12-04",
    "dishes": [
     {
      "type": "Studitopf",
-     "name": "Grüner Erbseneintopf",
-     "diet": "vegan",
+     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
+     "diet": "meat",
      "allergens": [
-      "Sl"
+      "Gl",
+      "GlW",
+      "So"
+     ],
+     "additives": [
+      "2"
+     ]
+    },
+    {
+     "type": "Fleisch",
+     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfefferrahmsauce",
+     "diet": "meat",
+     "allergens": [
+      "Mi"
      ],
      "additives": []
     },
     {
      "type": "Fisch",
-     "name": "Zanderfilet (1 Stück) nach Müllerin Art mit Zitronensauce",
+     "name": "Panierter Seelachs (1 Stück) mit Zitronensauce",
      "diet": "meat",
      "allergens": [
       "Fi",
@@ -187,10 +54,16 @@
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
+     "name": "Lebkuchen Mousse",
      "diet": "meat",
-     "allergens": [],
-     "additives": []
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": [
+      "14"
+     ]
     }
    ]
   },
@@ -242,8 +115,8 @@
       "Sl"
      ],
      "additives": [
-      "Kn",
-      "11"
+      "11",
+      "Kn"
      ]
     },
     {
@@ -556,6 +429,97 @@
      "type": "Studitopf",
      "name": "Zartweizen mit Kürbis, Lauch und Kräutern",
      "diet": "vegan",
+     "allergens": [
+      "Gl",
+      "GlW"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "dishes": [
+    {
+     "type": "Studitopf",
+     "name": "Pikanter Pilztopf mit Kartoffeln und Kraut",
+     "diet": "vegan",
+     "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Vegetarisch/fleischlos",
+     "name": "Spinatknödel mit Bergkäsesauce",
+     "diet": "meat",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "15",
+      "99"
+     ]
+    },
+    {
+     "type": "Fleisch",
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "diet": "meat",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Sl",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "dishes": [
+    {
+     "type": "Wok",
+     "name": "Asiatische Reispfanne mit Gemüse und Ei",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Studitopf",
+     "name": "Wintergemüseeintopf",
+     "diet": "vegan",
+     "allergens": [
+      "Sl"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Schweineschnitzel Wiener Art (1 Stück)",
+     "diet": "meat",
      "allergens": [
       "Gl",
       "GlW"
