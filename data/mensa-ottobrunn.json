@@ -2,39 +2,48 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-04T05:17+00:00",
+ "fetched": "2026-12-07T15:30+00:00",
  "days": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "dishes": [
     {
-     "type": "Studitopf",
-     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
-     "diet": "meat",
+     "type": "Pasta",
+     "name": "Tortellini Verdura mit Kürbis-Tomatensauce",
+     "diet": "vegan",
      "allergens": [
       "Gl",
       "GlW",
-      "So"
+      "Sl"
      ],
      "additives": [
-      "2"
+      "Kn"
      ]
     },
     {
-     "type": "Fleisch",
-     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfefferrahmsauce",
-     "diet": "meat",
-     "allergens": [
-      "Mi"
-     ],
+     "type": "Studitopf",
+     "name": "Reistopf mit Kidneybohnen, Paprika und Mais",
+     "diet": "vegan",
+     "allergens": [],
      "additives": []
     },
     {
-     "type": "Fisch",
-     "name": "Panierter Seelachs (1 Stück) mit Zitronensauce",
+     "type": "Fleisch",
+     "name": "Pikante Chickenwings (6 Stück) mit Sweet-Chili-Sauce",
      "diet": "meat",
      "allergens": [
-      "Fi",
+      "Sf"
+     ],
+     "additives": [
+      "Kn"
+     ]
+    },
+    {
+     "type": "Süßspeise",
+     "name": "Mini-Germknödel mit Kirschfüllung, dazu Vanillesauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
       "Gl",
       "GlW",
       "Mi"
@@ -42,7 +51,7 @@
      "additives": []
     },
     {
-     "type": "Süßspeise",
+     "type": "",
      "name": "Apfelstrudel mit Vanillesauce",
      "diet": "vegetarian",
      "allergens": [
@@ -51,59 +60,6 @@
       "Mi"
      ],
      "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Lebkuchen Mousse",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "14"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "dishes": [
-    {
-     "type": "Pasta",
-     "name": "Tortellini mit Kürbis-Tomatensauce",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Sl"
-     ],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Grüne Bohnen in Kokos-Zitronensauce",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Pikante Chickenwings (6 Stück) mit Sweet-Chili-Sauce",
-     "diet": "meat",
-     "allergens": [
-      "Sf",
-      "Sl"
-     ],
-     "additives": [
-      "11",
-      "Kn"
-     ]
     },
     {
      "type": "Vegan",
@@ -115,15 +71,18 @@
       "Sl"
      ],
      "additives": [
-      "11",
       "Kn"
      ]
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
+     "name": "Grießbrei mit Zimtzucker",
+     "diet": "vegetarian",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
      "additives": []
     }
    ]
@@ -146,17 +105,10 @@
     },
     {
      "type": "Studitopf",
-     "name": "Veganer Eintopf mit Kraut, Kartoffeln und Roter Beete",
+     "name": "Kartoffelgulasch mit Paprika",
      "diet": "vegan",
-     "allergens": [
-      "Sw"
-     ],
-     "additives": [
-      "1",
-      "3",
-      "5",
-      "9"
-     ]
+     "allergens": [],
+     "additives": []
     },
     {
      "type": "Süßspeise",
@@ -200,6 +152,15 @@
    "date": "2026-12-09",
    "dishes": [
     {
+     "type": "Grill",
+     "name": "Pfannengyros vom Schwein (S vom Strohschwein)",
+     "diet": "meat",
+     "allergens": [],
+     "additives": [
+      "Kn"
+     ]
+    },
+    {
      "type": "Wok",
      "name": "Gemüsecurry aus Blumenkohl und Broccoli",
      "diet": "vegan",
@@ -210,12 +171,16 @@
     },
     {
      "type": "Studitopf",
-     "name": "Eintopf mit Reis, Bohnen und Gemüse",
-     "diet": "vegan",
+     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
+     "diet": "meat",
      "allergens": [
-      "Sl"
+      "Gl",
+      "GlW",
+      "So"
      ],
-     "additives": []
+     "additives": [
+      "2"
+     ]
     },
     {
      "type": "Vegetarisch/fleischlos",
@@ -231,8 +196,8 @@
       "So"
      ],
      "additives": [
-      "Kn",
-      "1"
+      "1",
+      "Kn"
      ]
     },
     {
@@ -273,13 +238,12 @@
     },
     {
      "type": "Grill",
-     "name": "Gegrillte Hähnchenbrust (1 Stück) mit Pfannengemüse",
+     "name": "Gegrillte Hähnchenbrust (1 Stück) mit Ofengemüse",
      "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
+     "allergens": [],
+     "additives": [
+      "Kn"
+     ]
     },
     {
      "type": "Studitopf",
@@ -291,17 +255,25 @@
      ]
     },
     {
-     "type": "Vegan",
-     "name": "Veganes Tomatenragout mit Falafel",
-     "diet": "vegan",
+     "type": "Fleisch",
+     "name": "Weißwurst-Gulasch mit Champignons",
+     "diet": "meat",
      "allergens": [
       "Gl",
       "GlW",
-      "Sf"
+      "Mi",
+      "So"
      ],
      "additives": [
-      "Kn"
+      "8"
      ]
+    },
+    {
+     "type": "Vegan",
+     "name": "Veganes Zucchini-Hummus mit Kürbis-Falafel",
+     "diet": "vegan",
+     "allergens": [],
+     "additives": []
     },
     {
      "type": "Dessert (Glas)",
@@ -436,6 +408,18 @@
      "additives": []
     },
     {
+     "type": "Süßspeise",
+     "name": "Dampfnudel mit Vanillesauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": []
+    },
+    {
      "type": "Dessert (Glas)",
      "name": "Tagesdessert",
      "diet": "meat",
@@ -456,19 +440,16 @@
     },
     {
      "type": "Vegetarisch/fleischlos",
-     "name": "Spinatknödel mit Bergkäsesauce",
+     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
      "diet": "meat",
      "allergens": [
       "Ei",
       "Gl",
       "GlW",
-      "Mi",
-      "Sw"
+      "Mi"
      ],
      "additives": [
-      "5",
-      "15",
-      "99"
+      "15"
      ]
     },
     {
@@ -499,15 +480,6 @@
    "date": "2026-12-17",
    "dishes": [
     {
-     "type": "Wok",
-     "name": "Asiatische Reispfanne mit Gemüse und Ei",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei"
-     ],
-     "additives": []
-    },
-    {
      "type": "Studitopf",
      "name": "Wintergemüseeintopf",
      "diet": "vegan",
@@ -525,6 +497,69 @@
       "GlW"
      ],
      "additives": []
+    },
+    {
+     "type": "Süßspeise",
+     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "dishes": [
+    {
+     "type": "Studitopf",
+     "name": "Kartoffeleintopf mit Majoran",
+     "diet": "vegan",
+     "allergens": [
+      "Sl"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Fisch",
+     "name": "Panierter Seelachs (1 Stück) mit Remouladensuce",
+     "diet": "meat",
+     "allergens": [
+      "Ei",
+      "Fi",
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sf"
+     ],
+     "additives": [
+      "9"
+     ]
+    },
+    {
+     "type": "Süßspeise",
+     "name": "Kaiserschmarrn mit Apfelmus",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": [
+      "3"
+     ]
     },
     {
      "type": "Dessert (Glas)",
