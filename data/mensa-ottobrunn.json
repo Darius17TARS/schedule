@@ -2,10 +2,10 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-07T15:30+00:00",
+ "fetched": "2026-12-08T15:34+00:00",
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "dishes": [
     {
      "type": "Pasta",
@@ -21,8 +21,41 @@
      ]
     },
     {
+     "type": "Grill",
+     "name": "Köfte (3 Stück) mit Tzatziki",
+     "diet": "meat",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": [
+      "Kn"
+     ]
+    },
+    {
+     "type": "Studitopf",
+     "name": "Orientalischer Linseneintopf mit Gemüse",
+     "diet": "vegan",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "So"
+     ],
+     "additives": [
+      "2"
+     ]
+    },
+    {
      "type": "Studitopf",
      "name": "Reistopf mit Kidneybohnen, Paprika und Mais",
+     "diet": "vegan",
+     "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Studitopf",
+     "name": "Kartoffelgulasch mit Paprika",
      "diet": "vegan",
      "allergens": [],
      "additives": []
@@ -40,7 +73,7 @@
     },
     {
      "type": "Süßspeise",
-     "name": "Mini-Germknödel mit Kirschfüllung, dazu Vanillesauce",
+     "name": "Apfelkücherl mit Vanillesauce",
      "diet": "vegetarian",
      "allergens": [
       "Ei",
@@ -51,13 +84,11 @@
      "additives": []
     },
     {
-     "type": "",
-     "name": "Apfelstrudel mit Vanillesauce",
-     "diet": "vegetarian",
+     "type": "Vegan",
+     "name": "Veganes Sojagulasch mit Paprika",
+     "diet": "vegan",
      "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
+      "So"
      ],
      "additives": []
     },
@@ -83,67 +114,6 @@
       "GlW",
       "Mi"
      ],
-     "additives": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "dishes": [
-    {
-     "type": "Grill",
-     "name": "Köfte (3 Stück) mit Gurken-Minz-Joghurt-Dip",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Kartoffelgulasch mit Paprika",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Süßspeise",
-     "name": "Apfelkücherl mit Vanillesauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegan",
-     "name": "Veganes Sojagulasch mit Paprika",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlG",
-      "GlW",
-      "Sf",
-      "Sl",
-      "So"
-     ],
-     "additives": [
-      "1",
-      "2"
-     ]
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
      "additives": []
     }
    ]
@@ -196,8 +166,8 @@
       "So"
      ],
      "additives": [
-      "1",
-      "Kn"
+      "Kn",
+      "1"
      ]
     },
     {
@@ -256,7 +226,7 @@
     },
     {
      "type": "Fleisch",
-     "name": "Weißwurst-Gulasch mit Champignons",
+     "name": "Bayerisches Würstelgulasch mit Champignons",
      "diet": "meat",
      "allergens": [
       "Gl",
@@ -560,6 +530,39 @@
      "additives": [
       "3"
      ]
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "dishes": [
+    {
+     "type": "Studitopf",
+     "name": "Champignonreistopf",
+     "diet": "vegan",
+     "allergens": [
+      "Sl"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Hackfleischbällchen (9 Stück) mit Rahmsauce",
+     "diet": "meat",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": []
     },
     {
      "type": "Dessert (Glas)",
