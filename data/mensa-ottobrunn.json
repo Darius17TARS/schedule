@@ -2,31 +2,16 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-08T15:34+00:00",
+ "fetched": "2026-12-09T17:58+00:00",
  "days": [
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "dishes": [
     {
-     "type": "Pasta",
-     "name": "Tortellini Verdura mit Kürbis-Tomatensauce",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Sl"
-     ],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
      "type": "Grill",
-     "name": "Köfte (3 Stück) mit Tzatziki",
+     "name": "Pfannengyros vom Schwein (S vom Strohschwein) mit Tzatziki",
      "diet": "meat",
      "allergens": [
-      "Gl",
-      "GlW",
       "Mi"
      ],
      "additives": [
@@ -34,8 +19,8 @@
      ]
     },
     {
-     "type": "Studitopf",
-     "name": "Orientalischer Linseneintopf mit Gemüse",
+     "type": "Wok",
+     "name": "Gemüsecurry aus Blumenkohl und Broccoli",
      "diet": "vegan",
      "allergens": [
       "Gl",
@@ -43,37 +28,49 @@
       "So"
      ],
      "additives": [
+      "Kn",
       "2"
      ]
     },
     {
      "type": "Studitopf",
-     "name": "Reistopf mit Kidneybohnen, Paprika und Mais",
+     "name": "Veganes Sojagulasch mit Kürbis und Gemüse",
      "diet": "vegan",
-     "allergens": [],
+     "allergens": [
+      "So"
+     ],
      "additives": []
     },
     {
-     "type": "Studitopf",
-     "name": "Kartoffelgulasch mit Paprika",
+     "type": "Vegetarisch/fleischlos",
+     "name": "Quinoa-Grünkern-Strudel mit Soja-Dip",
      "diet": "vegan",
-     "allergens": [],
-     "additives": []
+     "allergens": [
+      "Gl",
+      "GlG",
+      "GlW",
+      "Sf",
+      "Sl",
+      "So"
+     ],
+     "additives": [
+      "1",
+      "3",
+      "Kn"
+     ]
     },
     {
      "type": "Fleisch",
-     "name": "Pikante Chickenwings (6 Stück) mit Sweet-Chili-Sauce",
+     "name": "Putengulasch mit Paprika",
      "diet": "meat",
-     "allergens": [
-      "Sf"
-     ],
+     "allergens": [],
      "additives": [
       "Kn"
      ]
     },
     {
-     "type": "Süßspeise",
-     "name": "Apfelkücherl mit Vanillesauce",
+     "type": "Tagessupe, Brot, Obst",
+     "name": "Börekschnecke mit Feta",
      "diet": "vegetarian",
      "allergens": [
       "Ei",
@@ -84,106 +81,18 @@
      "additives": []
     },
     {
-     "type": "Vegan",
-     "name": "Veganes Sojagulasch mit Paprika",
-     "diet": "vegan",
-     "allergens": [
-      "So"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegan",
-     "name": "Thailändische Frühlingsrolle mit Sweet-Chilisauce",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Sl"
-     ],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
      "type": "Dessert (Glas)",
-     "name": "Grießbrei mit Zimtzucker",
+     "name": "Pudding Vanillegeschmack mit Erdbeeren",
      "diet": "vegetarian",
      "allergens": [
-      "Gl",
-      "GlW",
       "Mi"
      ],
      "additives": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "dishes": [
-    {
-     "type": "Grill",
-     "name": "Pfannengyros vom Schwein (S vom Strohschwein)",
-     "diet": "meat",
-     "allergens": [],
-     "additives": [
-      "Kn"
-     ]
     },
     {
-     "type": "Wok",
-     "name": "Gemüsecurry aus Blumenkohl und Broccoli",
+     "type": "",
+     "name": "Frische Ananas mit Kokosflocken",
      "diet": "vegan",
-     "allergens": [],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Eintopf mit roten Linsen, Möhren und Blumenkohl",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "So"
-     ],
-     "additives": [
-      "2"
-     ]
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Quinoa-Grünkern-Strudel mit Sauerrahm-Dip",
-     "diet": "vegetarian",
-     "allergens": [
-      "Gl",
-      "GlG",
-      "GlW",
-      "Mi",
-      "Sf",
-      "Sl",
-      "So"
-     ],
-     "additives": [
-      "Kn",
-      "1"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Putengulasch mit Paprika",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
      "allergens": [],
      "additives": []
     }
@@ -243,6 +152,18 @@
      "name": "Veganes Zucchini-Hummus mit Kürbis-Falafel",
      "diet": "vegan",
      "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Tagessupe, Brot, Obst",
+     "name": "Börekschnecke mit Feta",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
      "additives": []
     },
     {
@@ -563,6 +484,41 @@
       "Mi"
      ],
      "additives": []
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "dishes": [
+    {
+     "type": "Studitopf",
+     "name": "Gemüsegulasch",
+     "diet": "vegan",
+     "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Rinderroulade in Rotweinsauce (1 Stück)",
+     "diet": "meat",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Sf",
+      "Sw"
+     ],
+     "additives": [
+      "2",
+      "5",
+      "99"
+     ]
     },
     {
      "type": "Dessert (Glas)",
