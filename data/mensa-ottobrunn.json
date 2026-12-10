@@ -2,108 +2,29 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-09T17:58+00:00",
+ "fetched": "2026-12-10T19:47+00:00",
  "days": [
-  {
-   "date": "2026-12-09",
-   "dishes": [
-    {
-     "type": "Grill",
-     "name": "Pfannengyros vom Schwein (S vom Strohschwein) mit Tzatziki",
-     "diet": "meat",
-     "allergens": [
-      "Mi"
-     ],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Wok",
-     "name": "Gemüsecurry aus Blumenkohl und Broccoli",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "So"
-     ],
-     "additives": [
-      "Kn",
-      "2"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Veganes Sojagulasch mit Kürbis und Gemüse",
-     "diet": "vegan",
-     "allergens": [
-      "So"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Quinoa-Grünkern-Strudel mit Soja-Dip",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlG",
-      "GlW",
-      "Sf",
-      "Sl",
-      "So"
-     ],
-     "additives": [
-      "1",
-      "3",
-      "Kn"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Putengulasch mit Paprika",
-     "diet": "meat",
-     "allergens": [],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Tagessupe, Brot, Obst",
-     "name": "Börekschnecke mit Feta",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Pudding Vanillegeschmack mit Erdbeeren",
-     "diet": "vegetarian",
-     "allergens": [
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "",
-     "name": "Frische Ananas mit Kokosflocken",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    }
-   ]
-  },
   {
    "date": "2026-12-10",
    "dishes": [
     {
      "type": "Pasta",
-     "name": "Kürbis-Teigtaschen mit Käsesauce, Kirschtomaten und Basilikum",
+     "name": "Tortellini mit Käsefüllung dazu Tomatensauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sl"
+     ],
+     "additives": [
+      "Kn"
+     ]
+    },
+    {
+     "type": "",
+     "name": "Ravioli gefüllt mit Tomate und Basilikum, dazu Tomatensauce",
      "diet": "vegetarian",
      "allergens": [
       "Ei",
@@ -111,36 +32,43 @@
       "GlW",
       "Mi"
      ],
-     "additives": [
-      "Kn"
-     ]
+     "additives": []
     },
     {
      "type": "Grill",
      "name": "Gegrillte Hähnchenbrust (1 Stück) mit Ofengemüse",
      "diet": "meat",
-     "allergens": [],
+     "allergens": [
+      "Gl",
+      "GlG",
+      "Sf",
+      "Sl"
+     ],
      "additives": [
+      "1",
       "Kn"
      ]
     },
     {
      "type": "Studitopf",
-     "name": "Pikanter Eintopf mit weißen Bohnen und Paprika",
+     "name": "Gelbes Gemüsecurry",
      "diet": "vegan",
-     "allergens": [],
+     "allergens": [
+      "So"
+     ],
      "additives": [
-      "2"
+      "Kn"
      ]
     },
     {
      "type": "Fleisch",
-     "name": "Bayerisches Würstelgulasch mit Champignons",
+     "name": "Bayerisches Weißwurstgulasch mit Champignons",
      "diet": "meat",
      "allergens": [
       "Gl",
       "GlW",
       "Mi",
+      "Sl",
       "So"
      ],
      "additives": [
@@ -168,10 +96,14 @@
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
+     "name": "Mangocreme",
+     "diet": "vegetarian",
+     "allergens": [
+      "Mi"
+     ],
+     "additives": [
+      "14"
+     ]
     }
    ]
   },
@@ -190,14 +122,11 @@
     },
     {
      "type": "Fisch",
-     "name": "Gebratenes Seelachsfilet (1 Stück) mit Gemüse und Weißweinsauce",
+     "name": "Gebratenes Seelachsfilet (1 Stück) mit Weißweinsauce",
      "diet": "meat",
      "allergens": [
       "Fi",
-      "Gl",
-      "GlW",
       "Mi",
-      "Sl",
       "Sw"
      ],
      "additives": [
@@ -518,6 +447,40 @@
       "2",
       "5",
       "99"
+     ]
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "dishes": [
+    {
+     "type": "Studitopf",
+     "name": "Bunter Gemüseeintopf",
+     "diet": "vegan",
+     "allergens": [
+      "Sl"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Wiener Würstchen (2 Stück) mit Kartoffelsalat",
+     "diet": "meat",
+     "allergens": [
+      "Sf"
+     ],
+     "additives": [
+      "2",
+      "3",
+      "8"
      ]
     },
     {
