@@ -2,63 +2,20 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-10T19:47+00:00",
+ "fetched": "2026-12-11T20:58+00:00",
  "days": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "dishes": [
     {
-     "type": "Pasta",
-     "name": "Tortellini mit Käsefüllung dazu Tomatensauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi",
-      "Sl"
-     ],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "",
-     "name": "Ravioli gefüllt mit Tomate und Basilikum, dazu Tomatensauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Grill",
-     "name": "Gegrillte Hähnchenbrust (1 Stück) mit Ofengemüse",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlG",
-      "Sf",
-      "Sl"
-     ],
-     "additives": [
-      "1",
-      "Kn"
-     ]
-    },
-    {
      "type": "Studitopf",
-     "name": "Gelbes Gemüsecurry",
+     "name": "Mexikanisches Chili sin carne mit Soja und Tofu",
      "diet": "vegan",
      "allergens": [
+      "Sl",
       "So"
      ],
-     "additives": [
-      "Kn"
-     ]
+     "additives": []
     },
     {
      "type": "Fleisch",
@@ -72,53 +29,10 @@
       "So"
      ],
      "additives": [
+      "2",
+      "3",
       "8"
      ]
-    },
-    {
-     "type": "Vegan",
-     "name": "Veganes Zucchini-Hummus mit Kürbis-Falafel",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Tagessupe, Brot, Obst",
-     "name": "Börekschnecke mit Feta",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Mangocreme",
-     "diet": "vegetarian",
-     "allergens": [
-      "Mi"
-     ],
-     "additives": [
-      "14"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "dishes": [
-    {
-     "type": "Studitopf",
-     "name": "Linsensuppe mit Koriander und Minze",
-     "diet": "vegan",
-     "allergens": [
-      "Sf",
-      "Sl"
-     ],
-     "additives": []
     },
     {
      "type": "Fisch",
@@ -130,6 +44,7 @@
       "Sw"
      ],
      "additives": [
+      "Kn",
       "5",
       "99"
      ]
@@ -148,10 +63,16 @@
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
+     "name": "Lebkuchen Mousse",
      "diet": "meat",
-     "allergens": [],
-     "additives": []
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": [
+      "14"
+     ]
     }
    ]
   },
@@ -166,18 +87,7 @@
      "additives": []
     },
     {
-     "type": "Fleisch",
-     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück) und Bratensauce",
-     "diet": "meat",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegan",
+     "type": "Vegetarisch/fleischlos",
      "name": "Blumenkohl-Käse-Medaillon mit Salsa",
      "diet": "vegetarian",
      "allergens": [
@@ -189,6 +99,17 @@
      "additives": [
       "11"
      ]
+    },
+    {
+     "type": "Fleisch",
+     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück) und Bratensauce",
+     "diet": "meat",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW"
+     ],
+     "additives": []
     },
     {
      "type": "Dessert (Glas)",
@@ -226,6 +147,15 @@
       "GlW"
      ],
      "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Putengulasch mit Paprika",
+     "diet": "meat",
+     "allergens": [],
+     "additives": [
+      "Kn"
+     ]
     },
     {
      "type": "Süßspeise",
@@ -285,6 +215,21 @@
      "additives": [
       "5",
       "99"
+     ]
+    },
+    {
+     "type": "Fleisch",
+     "name": "Bayerisches Weißwurstgulasch mit Champignons",
+     "diet": "meat",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sl",
+      "So"
+     ],
+     "additives": [
+      "8"
      ]
     },
     {
