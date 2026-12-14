@@ -2,83 +2,31 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-11T20:58+00:00",
+ "fetched": "2026-12-14T20:59+00:00",
  "days": [
   {
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "dishes": [
     {
-     "type": "Studitopf",
-     "name": "Mexikanisches Chili sin carne mit Soja und Tofu",
-     "diet": "vegan",
-     "allergens": [
-      "Sl",
-      "So"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Bayerisches Weißwurstgulasch mit Champignons",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi",
-      "Sl",
-      "So"
-     ],
-     "additives": [
-      "2",
-      "3",
-      "8"
-     ]
-    },
-    {
-     "type": "Fisch",
-     "name": "Gebratenes Seelachsfilet (1 Stück) mit Weißweinsauce",
-     "diet": "meat",
-     "allergens": [
-      "Fi",
-      "Mi",
-      "Sw"
-     ],
-     "additives": [
-      "Kn",
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Süßspeise",
-     "name": "Marillenknödel mit Vanillesauce",
+     "type": "Pasta",
+     "name": "Teigtaschen gefüllt mit Trüffel und Käse in Tomatensauce",
      "diet": "vegetarian",
      "allergens": [
       "Ei",
       "Gl",
       "GlW",
-      "Mi"
+      "Mi",
+      "Sl"
      ],
      "additives": []
     },
     {
-     "type": "Dessert (Glas)",
-     "name": "Lebkuchen Mousse",
+     "type": "Grill",
+     "name": "Hähnchenspieß (1 Stück)",
      "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "14"
-     ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "dishes": [
+     "allergens": [],
+     "additives": []
+    },
     {
      "type": "Studitopf",
      "name": "Kartoffelgulasch mit Paprika",
@@ -93,16 +41,13 @@
      "allergens": [
       "Gl",
       "GlW",
-      "Mi",
-      "Sl"
+      "Mi"
      ],
-     "additives": [
-      "11"
-     ]
+     "additives": []
     },
     {
      "type": "Fleisch",
-     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück) und Bratensauce",
+     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück)",
      "diet": "meat",
      "allergens": [
       "Ei",
@@ -113,8 +58,19 @@
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
+     "name": "Kokos-Panna-Cotta mit Mangopüree",
      "diet": "meat",
+     "allergens": [
+      "Mi"
+     ],
+     "additives": [
+      "14"
+     ]
+    },
+    {
+     "type": "",
+     "name": "Frische Melone",
+     "diet": "vegan",
      "allergens": [],
      "additives": []
     }
