@@ -2,137 +2,23 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-16T00:27+00:00",
+ "fetched": "2026-12-16T15:26+00:00",
  "days": [
-  {
-   "date": "2026-12-15",
-   "dishes": [
-    {
-     "type": "Grill",
-     "name": "Gegrilltes Putensteak (1 Stück) mit Champignonsauce",
-     "diet": "meat",
-     "allergens": [
-      "Mi",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Kartoffelgulasch mit Paprika",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Studitopf",
-     "name": "Graupen-Gemüse-Eintopf",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlG",
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Blumenkohl-Käse-Medaillon mit Salsa",
-     "diet": "vegetarian",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "",
-     "name": "Thailändische Frühlingsrolle mit Salsa Dip",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Putengulasch mit Paprika",
-     "diet": "meat",
-     "allergens": [],
-     "additives": [
-      "Kn"
-     ]
-    },
-    {
-     "type": "Süßspeise",
-     "name": "Dampfnudel mit Vanillesauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "",
-     "name": "Marillenknödel mit Vanillesauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Kokos-Panna-Cotta mit Mangopüree",
-     "diet": "meat",
-     "allergens": [
-      "Mi"
-     ],
-     "additives": [
-      "14"
-     ]
-    },
-    {
-     "type": "",
-     "name": "Veganer Chiapudding mit Kokosmilch und Mangospiegel",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "",
-     "name": "Frische Melone",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    }
-   ]
-  },
   {
    "date": "2026-12-16",
    "dishes": [
     {
      "type": "Studitopf",
-     "name": "Pikanter Pilztopf mit Kartoffeln und Kraut",
+     "name": "Pikanter Pilztopf mit Kartoffeln und Karotten",
      "diet": "vegan",
-     "allergens": [],
+     "allergens": [
+      "Sl"
+     ],
      "additives": []
     },
     {
      "type": "Vegetarisch/fleischlos",
-     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
+     "name": "Spinatspätzle mit Bergkäse",
      "diet": "meat",
      "allergens": [
       "Ei",
@@ -146,12 +32,10 @@
     },
     {
      "type": "Fleisch",
-     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfeffer-Pilzrahmsauce",
      "diet": "meat",
      "allergens": [
-      "Gl",
-      "GlW",
-      "Sl",
+      "Mi",
       "Sw"
      ],
      "additives": [
@@ -161,23 +45,37 @@
     },
     {
      "type": "Fleisch",
-     "name": "Bayerisches Weißwurstgulasch mit Champignons",
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
      "diet": "meat",
      "allergens": [
-      "Gl",
-      "GlW",
-      "Mi",
       "Sl",
-      "So"
+      "Sw"
      ],
      "additives": [
-      "8"
+      "5",
+      "99"
      ]
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
+     "name": "Hausgemachtes Tiramisucreme mit Amaretto",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
+    },
+    {
+     "type": "",
+     "name": "Frische Ananas mit Kokosflocken",
+     "diet": "vegan",
      "allergens": [],
      "additives": []
     }
@@ -194,6 +92,19 @@
       "Sl"
      ],
      "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "diet": "meat",
+     "allergens": [
+      "Sl",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
     },
     {
      "type": "Fleisch",
