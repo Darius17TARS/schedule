@@ -2,36 +2,40 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-14T20:59+00:00",
+ "fetched": "2026-12-16T00:27+00:00",
  "days": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "dishes": [
     {
-     "type": "Pasta",
-     "name": "Teigtaschen gefüllt mit Trüffel und Käse in Tomatensauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi",
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
      "type": "Grill",
-     "name": "Hähnchenspieß (1 Stück)",
+     "name": "Gegrilltes Putensteak (1 Stück) mit Champignonsauce",
      "diet": "meat",
-     "allergens": [],
-     "additives": []
+     "allergens": [
+      "Mi",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
     },
     {
      "type": "Studitopf",
      "name": "Kartoffelgulasch mit Paprika",
      "diet": "vegan",
      "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Studitopf",
+     "name": "Graupen-Gemüse-Eintopf",
+     "diet": "vegan",
+     "allergens": [
+      "Gl",
+      "GlG",
+      "Sl"
+     ],
      "additives": []
     },
     {
@@ -46,61 +50,13 @@
      "additives": []
     },
     {
-     "type": "Fleisch",
-     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück)",
-     "diet": "meat",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Kokos-Panna-Cotta mit Mangopüree",
-     "diet": "meat",
-     "allergens": [
-      "Mi"
-     ],
-     "additives": [
-      "14"
-     ]
-    },
-    {
      "type": "",
-     "name": "Frische Melone",
+     "name": "Thailändische Frühlingsrolle mit Salsa Dip",
      "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "dishes": [
-    {
-     "type": "Grill",
-     "name": "Gegrilltes Putensteak (1 Stück) mit Champignonsauce",
-     "diet": "meat",
      "allergens": [
       "Gl",
       "GlW",
-      "Mi",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Studitopf",
-     "name": "Zartweizen mit Kürbis, Lauch und Kräutern",
-     "diet": "vegan",
-     "allergens": [
-      "Gl",
-      "GlW"
+      "Sl"
      ],
      "additives": []
     },
@@ -126,9 +82,39 @@
      "additives": []
     },
     {
+     "type": "",
+     "name": "Marillenknödel mit Vanillesauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": []
+    },
+    {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
+     "name": "Kokos-Panna-Cotta mit Mangopüree",
      "diet": "meat",
+     "allergens": [
+      "Mi"
+     ],
+     "additives": [
+      "14"
+     ]
+    },
+    {
+     "type": "",
+     "name": "Veganer Chiapudding mit Kokosmilch und Mangospiegel",
+     "diet": "vegan",
+     "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "",
+     "name": "Frische Melone",
+     "diet": "vegan",
      "allergens": [],
      "additives": []
     }
