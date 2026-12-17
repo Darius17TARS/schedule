@@ -2,14 +2,14 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-16T15:26+00:00",
+ "fetched": "2026-12-17T11:00+00:00",
  "days": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "dishes": [
     {
      "type": "Studitopf",
-     "name": "Pikanter Pilztopf mit Kartoffeln und Karotten",
+     "name": "Pikanter Gemüseeintopf mit Kürbis",
      "diet": "vegan",
      "allergens": [
       "Sl"
@@ -18,16 +18,48 @@
     },
     {
      "type": "Vegetarisch/fleischlos",
-     "name": "Spinatspätzle mit Bergkäse",
-     "diet": "meat",
+     "name": "Börekschnecke mit Feta",
+     "diet": "vegetarian",
      "allergens": [
       "Ei",
       "Gl",
       "GlW",
       "Mi"
      ],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Schweineschnitzel Wiener Art (1 Stück)",
+     "diet": "meat",
+     "allergens": [
+      "Gl",
+      "GlW"
+     ],
+     "additives": []
+    },
+    {
+     "type": "",
+     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück)",
+     "diet": "meat",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
+     "diet": "meat",
+     "allergens": [
+      "Sl",
+      "Sw"
+     ],
      "additives": [
-      "15"
+      "5",
+      "99"
      ]
     },
     {
@@ -44,81 +76,8 @@
      ]
     },
     {
-     "type": "Fleisch",
-     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
-     "diet": "meat",
-     "allergens": [
-      "Sl",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Hausgemachtes Tiramisucreme mit Amaretto",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "",
-     "name": "Frische Ananas mit Kokosflocken",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "dishes": [
-    {
-     "type": "Studitopf",
-     "name": "Wintergemüseeintopf",
-     "diet": "vegan",
-     "allergens": [
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
-     "diet": "meat",
-     "allergens": [
-      "Sl",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Schweineschnitzel Wiener Art (1 Stück)",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
-    },
-    {
      "type": "Süßspeise",
-     "name": "Pfannkuchen mit Heidelbeerfüllung und Vanillesauce",
+     "name": "Pfannkuchen mit Heidelbeerfüllung dazu Vanillesauce oder Orangensauce",
      "diet": "vegetarian",
      "allergens": [
       "Ei",
@@ -130,10 +89,18 @@
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
+     "name": "Kirsch-Mascarpone-Creme",
+     "diet": "vegetarian",
+     "allergens": [
+      "Mi",
+      "Sc",
+      "ScM",
+      "Sw"
+     ],
+     "additives": [
+      "5",
+      "99"
+     ]
     }
    ]
   },
