@@ -2,114 +2,14 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-17T11:00+00:00",
+ "fetched": "2026-12-18T10:37+00:00",
  "days": [
-  {
-   "date": "2026-12-17",
-   "dishes": [
-    {
-     "type": "Studitopf",
-     "name": "Pikanter Gemüseeintopf mit Kürbis",
-     "diet": "vegan",
-     "allergens": [
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Vegetarisch/fleischlos",
-     "name": "Börekschnecke mit Feta",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Schweineschnitzel Wiener Art (1 Stück)",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
-    },
-    {
-     "type": "",
-     "name": "Hähnchenschnitzel mit Kürbiskernpanade (1 Stück)",
-     "diet": "meat",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Rinderbraten (1 Scheibe) mit Rotweinsauce",
-     "diet": "meat",
-     "allergens": [
-      "Sl",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Fleisch",
-     "name": "Schweinegeschnetzeltes (S vom Strohschwein) in Pfeffer-Pilzrahmsauce",
-     "diet": "meat",
-     "allergens": [
-      "Mi",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Süßspeise",
-     "name": "Pfannkuchen mit Heidelbeerfüllung dazu Vanillesauce oder Orangensauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Kirsch-Mascarpone-Creme",
-     "diet": "vegetarian",
-     "allergens": [
-      "Mi",
-      "Sc",
-      "ScM",
-      "Sw"
-     ],
-     "additives": [
-      "5",
-      "99"
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-18",
    "dishes": [
     {
      "type": "Studitopf",
-     "name": "Kartoffeleintopf mit Majoran",
+     "name": "Grüner Erbseneintopf",
      "diet": "vegan",
      "allergens": [
       "Sl"
@@ -121,35 +21,20 @@
      "name": "Panierter Seelachs (1 Stück) mit Remouladensuce",
      "diet": "meat",
      "allergens": [
-      "Ei",
       "Fi",
       "Gl",
       "GlW",
-      "Mi",
       "Sf"
      ],
      "additives": [
+      "1",
       "9"
      ]
     },
     {
-     "type": "Süßspeise",
-     "name": "Kaiserschmarrn mit Apfelmus",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
-     ],
-     "additives": [
-      "3"
-     ]
-    },
-    {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
+     "name": "Kokos-Frucht-Smoothie",
+     "diet": "vegan",
      "allergens": [],
      "additives": []
     }
