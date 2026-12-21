@@ -2,50 +2,14 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-18T10:37+00:00",
+ "fetched": "2026-12-21T11:55+00:00",
  "days": [
-  {
-   "date": "2026-12-18",
-   "dishes": [
-    {
-     "type": "Studitopf",
-     "name": "Grüner Erbseneintopf",
-     "diet": "vegan",
-     "allergens": [
-      "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Fisch",
-     "name": "Panierter Seelachs (1 Stück) mit Remouladensuce",
-     "diet": "meat",
-     "allergens": [
-      "Fi",
-      "Gl",
-      "GlW",
-      "Sf"
-     ],
-     "additives": [
-      "1",
-      "9"
-     ]
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Kokos-Frucht-Smoothie",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    }
-   ]
-  },
   {
    "date": "2026-12-21",
    "dishes": [
     {
      "type": "Studitopf",
-     "name": "Champignonreistopf",
+     "name": "Grüner Erbseneintopf",
      "diet": "vegan",
      "allergens": [
       "Sl"
@@ -60,16 +24,36 @@
       "Ei",
       "Gl",
       "GlW",
+      "Mi",
+      "Sl"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Süßspeise",
+     "name": "Pfannkuchen mit Kirschfüllung und Vanillesauce",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
       "Mi"
      ],
      "additives": []
     },
     {
      "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
+     "name": "Creme Tiramisu",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": [
+      "14"
+     ]
     }
    ]
   },
