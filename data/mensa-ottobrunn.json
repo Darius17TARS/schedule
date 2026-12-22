@@ -2,19 +2,35 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-21T11:55+00:00",
+ "fetched": "2026-12-22T11:41+00:00",
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "dishes": [
     {
      "type": "Studitopf",
-     "name": "Grüner Erbseneintopf",
+     "name": "Gemüsecurry aus Blumenkohl und Broccoli",
      "diet": "vegan",
+     "allergens": [],
+     "additives": [
+      "Kn"
+     ]
+    },
+    {
+     "type": "Fleisch",
+     "name": "Rinderroulade in Glühweinsauce (1 Stück)",
+     "diet": "meat",
      "allergens": [
-      "Sl"
+      "Mi",
+      "Sf",
+      "Sl",
+      "Sw"
      ],
-     "additives": []
+     "additives": [
+      "2",
+      "5",
+      "99"
+     ]
     },
     {
      "type": "Fleisch",
@@ -26,18 +42,6 @@
       "GlW",
       "Mi",
       "Sl"
-     ],
-     "additives": []
-    },
-    {
-     "type": "Süßspeise",
-     "name": "Pfannkuchen mit Kirschfüllung und Vanillesauce",
-     "diet": "vegetarian",
-     "allergens": [
-      "Ei",
-      "Gl",
-      "GlW",
-      "Mi"
      ],
      "additives": []
     },
@@ -54,41 +58,6 @@
      "additives": [
       "14"
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "dishes": [
-    {
-     "type": "Studitopf",
-     "name": "Gemüsegulasch",
-     "diet": "vegan",
-     "allergens": [],
-     "additives": []
-    },
-    {
-     "type": "Fleisch",
-     "name": "Rinderroulade in Rotweinsauce (1 Stück)",
-     "diet": "meat",
-     "allergens": [
-      "Gl",
-      "GlW",
-      "Sf",
-      "Sw"
-     ],
-     "additives": [
-      "2",
-      "5",
-      "99"
-     ]
-    },
-    {
-     "type": "Dessert (Glas)",
-     "name": "Tagesdessert",
-     "diet": "meat",
-     "allergens": [],
-     "additives": []
     }
    ]
   },
