@@ -2,7 +2,7 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-30T11:56+00:00",
+ "fetched": "2026-12-31T12:24+00:00",
  "days": [
   {
    "date": "2027-01-07",
@@ -218,6 +218,63 @@
       "Mi"
      ],
      "additives": []
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "dishes": [
+    {
+     "type": "Pasta",
+     "name": "Spinatspätzlepfanne mit Bergkäse und abgeschmelzten Zwiebeln",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Gl",
+      "GlW",
+      "Mi"
+     ],
+     "additives": [
+      "15"
+     ]
+    },
+    {
+     "type": "Wok",
+     "name": "Rindfleischstreifen Spicy Ginger mit Bambussprossen",
+     "diet": "meat",
+     "allergens": [
+      "Sl",
+      "So"
+     ],
+     "additives": [
+      "Kn"
+     ]
+    },
+    {
+     "type": "Studitopf",
+     "name": "Bunte Gemüsepaella",
+     "diet": "vegan",
+     "allergens": [],
+     "additives": []
+    },
+    {
+     "type": "Vegetarisch/fleischlos",
+     "name": "Pastinaken-Karotten-Auflauf mit Kräuterdip",
+     "diet": "vegetarian",
+     "allergens": [
+      "Ei",
+      "Mi"
+     ],
+     "additives": [
+      "Kn"
+     ]
     },
     {
      "type": "Dessert (Glas)",
