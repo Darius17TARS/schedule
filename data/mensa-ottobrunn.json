@@ -2,7 +2,7 @@
  "canteen": "Mensa Ottobrunn",
  "address": "Willy-Messerschmitt-Str. 5, Taufkirchen",
  "source": "https://www.studierendenwerk-muenchen-oberbayern.de/mensa/speiseplan/speiseplan_433_-de.html",
- "fetched": "2026-12-31T12:24+00:00",
+ "fetched": "2027-01-01T12:53+00:00",
  "days": [
   {
    "date": "2027-01-07",
@@ -143,8 +143,8 @@
       "Sl"
      ],
      "additives": [
-      "Kn",
-      "11"
+      "11",
+      "Kn"
      ]
     },
     {
@@ -275,6 +275,57 @@
      "additives": [
       "Kn"
      ]
+    },
+    {
+     "type": "Dessert (Glas)",
+     "name": "Tagesdessert",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "dishes": [
+    {
+     "type": "Pasta",
+     "name": "Pasta mit Gemüsebolognese",
+     "diet": "vegan",
+     "allergens": [
+      "Gl",
+      "GlW",
+      "Sl"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Wok",
+     "name": "Gemüsecurry mit Süßkartoffeln",
+     "diet": "vegan",
+     "allergens": [
+      "Sf"
+     ],
+     "additives": [
+      "Kn"
+     ]
+    },
+    {
+     "type": "Studitopf",
+     "name": "Bulgur mit roten Linsen, Bohnen und Tomaten",
+     "diet": "vegan",
+     "allergens": [
+      "Gl",
+      "GlW"
+     ],
+     "additives": []
+    },
+    {
+     "type": "Fleisch",
+     "name": "Hähnchenbrust vom Grill (1 Stück)",
+     "diet": "meat",
+     "allergens": [],
+     "additives": []
     },
     {
      "type": "Dessert (Glas)",
